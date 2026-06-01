@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .brewery-card {
+    @apply mx-auto px-4;
+  }
+}
+
+/* Page transition: fade */
+.fade-enter-active, .fade-leave-active {
+  @apply transition-opacity duration-200;
+}
+.fade-enter-from, .fade-leave-to {
+  @apply opacity-0;
+}
+.fade-enter-to, .fade-leave-from {
+  @apply opacity-100;
+}
